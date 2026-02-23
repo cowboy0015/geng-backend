@@ -1,0 +1,1 @@
+{"version":3,"file":"CurveConfig.js","sourceRoot":"","sources":["../../../src/models/CurveConfig.ts"],"names":[],"mappings":";;;;;AAAA,iBAAiB;AACjB,wDAA2C;AAG3C,MAAM,iBAAiB,GAAG,IAAI,kBAAQ,CAAC,MAAM,CAAC;IAC1C,UAAU,EAAE,EAAE,IAAI,EAAE,MAAM,EAAE,QAAQ,EAAE,IAAI,EAAE;CAC/C,CAAC,CAAC;AAEH,MAAM,WAAW,GAAG,kBAAQ,CAAC,KAAK,CAAC,aAAa,EAAE,iBAAiB,CAAC,CAAC;AAErE,kBAAe,WAAW,CAAC"}
